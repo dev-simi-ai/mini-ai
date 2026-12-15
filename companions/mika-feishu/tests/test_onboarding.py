@@ -4,9 +4,12 @@ import io
 import json
 import os
 from pathlib import Path
+import sys
 import tempfile
 import unittest
 from unittest.mock import Mock, patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from mika_feishu.config import load_config, save_config
 from mika_feishu.locking import instance_lock

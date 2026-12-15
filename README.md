@@ -4,9 +4,9 @@
 
 # Mika
 
-**The AI assistant that lives in your phone: say one sentence, and it gets the job done in the background.**
+**Your on-device AI assistant—say one sentence, and it gets the job done in the background.**
 
-It operates apps, browses the web, runs code, makes images and videos, answers and places calls, and reads and writes your phone's data. It works on a hidden background screen, so you keep using your phone as usual.
+It operates apps, browses the web, runs code, creates images and videos, answers and places calls, and reads or writes phone data. It works on a separate background screen, so you can keep using your phone normally.
 
 <a href="https://github.com/wangzan101/Mika/releases/latest"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/readme/download.en.dark.svg" /><img src="docs/media/readme/download.en.light.svg" height="102" alt="Download APK" /></picture></a>&nbsp;<a href="https://github.com/wangzan101/Mika"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/media/readme/star.en.dark.svg" /><img src="docs/media/readme/star.en.light.svg" height="102" alt="Star" /></picture></a>
 
@@ -94,16 +94,90 @@ You can also say:
 | **Long-press power** | Once Mika is the default digital assistant, long-press to call it with the current screen attached |
 | **Phone calls** | Answers and places calls for you, then writes up a summary and follow-up messages |
 
-## Get started in three steps
+## Get started on Android
 
-1. **Install**: download the APK from [Releases](https://github.com/wangzan101/Mika/releases/latest).
-2. **Connect a model**: in Settings › Model, enter an API key, or just sign in with a ChatGPT, xAI or OpenRouter account ([models and sign-in](docs/models.en.md)). Models are billed at the provider's prices; Mika itself is free.
-3. **To operate phone apps**: follow the "Set up phone control" wizard in Settings and pair wireless debugging on the phone once ([setup guide](docs/setup-guide.en.md)). Skip this if you only want chat, web and files.
+<table>
+<tr>
+<td align="center" width="33%" valign="top">
 
-Then try saying: "Set alarms for 9:40 and 10:00 tomorrow morning".
+### 1 · Install
 
-> 💡 Have a computer handy? Send this to the AI agent on it and it will set everything up for you:<br/>
-> `Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB.`
+Download the latest APK from **[GitHub Releases](https://github.com/wangzan101/Mika/releases/latest)**.
+
+Android 10+ is supported. App control requires Android 12+; Android 14+ is recommended.
+
+</td>
+<td align="center" width="33%" valign="top">
+
+### 2 · Choose a model
+
+Open **Settings → Model**, enter a provider key, or sign in with ChatGPT, xAI, or OpenRouter.
+
+Provider use is billed by the provider; Mika itself is free.
+
+</td>
+<td align="center" width="33%" valign="top">
+
+### 3 · Enable app control
+
+Optional for chat, web, and files. Open **Settings → Phone control** and follow the on-device wizard.
+
+Supported phones can pair Wireless debugging automatically.
+
+</td>
+</tr>
+</table>
+
+### On-phone setup, in short
+
+1. **Open Mika** and finish model setup.
+2. Open **Settings → Phone control → Set up phone control**.
+3. On supported Android systems, enable Mika's accessibility service when prompted; Mika can then open Developer options and pair Wireless debugging itself.
+4. Approve the Android confirmation prompts, keep the pairing window open while pairing, and wait for **Phone control is ready**.
+
+<br/>
+
+<details>
+<summary><b>What you will be asked to turn on</b></summary>
+
+| Setting | Why Mika needs it | What you do |
+|---|---|---|
+| Developer options | Enables Android's local debugging connection | Open About phone and tap Build number 7 times |
+| USB debugging | Provides the underlying adb shell connection | Turn on USB debugging inside Developer options |
+| Wireless debugging | Lets Mika reconnect after restarts and updates | Turn on its switch and approve the network prompt |
+| Accessibility | Lets Mika read the screen and perform taps, text entry, and gestures | Turn Mika on in Accessibility settings and confirm |
+| Notifications | Used for pairing codes and task handoffs | Allow notifications, including the Pairing notification channel |
+
+The wizard can use the manual checklist if your phone or Android skin differs from the recognized setup flow. It also provides fallback startup methods for rooted phones, Shizuku, and a computer with a USB cable.
+
+</details>
+
+<div align="center">
+
+**✅ Chat, web, and files:** no phone-control setup required<br/>
+**📱 App operation:** Android 12+ · Android 14+ recommended<br/>
+**🔒 Privacy:** API keys are local; there is no Mika server
+
+</div>
+
+<br/>
+
+<p align="right"><b>→</b> <a href="docs/setup-guide.en.md">Read the complete Android setup guide</a></p>
+
+Then try: **“Set alarms for 9:40 and 10:00 tomorrow morning.”**
+
+<details>
+<summary><b>Already have a computer connected to the phone?</b></summary>
+
+The AI agent on the computer can perform the USB setup automatically:
+
+```text
+Follow https://github.com/wangzan101/Mika/blob/main/docs/install-with-agent.en.md to install Mika on the Android phone connected over USB.
+```
+
+This is optional. The primary setup flow is completed entirely on the Android device.
+
+</details>
 
 ## And more
 
